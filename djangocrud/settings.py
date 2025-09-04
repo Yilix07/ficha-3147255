@@ -79,7 +79,7 @@ WSGI_APPLICATION = "djangocrud.wsgi.application"
 # https://docs.djangoproject.com/en/5.2/ref/settings/#databases
 
 DATABASES = {
-    "default": dj_database_url.cofig (
+    "default": dj_database_url.config (
         default='postgresql://postgres:postgres@localhost:5432/mysite',
         conn_max_age=600
     )
